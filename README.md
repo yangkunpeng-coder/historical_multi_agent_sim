@@ -4,6 +4,8 @@
 
 **事件驱动的 LLM 历史社会多智能体仿真框架**
 
+[简体中文](README.md) | [English](README.en.md)
+
 Discrete-Event Simulation · LLM Agents · Social Modeling · ReAct
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
@@ -11,7 +13,7 @@ Discrete-Event Simulation · LLM Agents · Social Modeling · ReAct
 ![LLM](https://img.shields.io/badge/LLM-DeepSeek%20%7C%20Offline-4D6BFE)
 ![Version](https://img.shields.io/badge/Version-0.1.0-64748B)
 
-[项目定位](#项目定位) · [系统架构](#系统架构) · [智能体建模](#智能体建模) · [仿真案例](#仿真案例) · [快速开始](#快速开始)
+[项目定位](#项目定位) · [智能体建模](#智能体建模) · [仿真案例](#仿真案例) · [快速开始](#快速开始)
 
 </div>
 
@@ -39,118 +41,6 @@ Discrete-Event Simulation · LLM Agents · Social Modeling · ReAct
 - **事件系统负责连接两者：** 行为意图先转换为事件，再由注册的事件处理器执行，形成可追踪的状态变化。
 
 当前仓库提供可运行的 County Exam（晚清县试准备）MVP：支持 DeepSeek 决策，也支持无需 API Key 的离线确定性策略。项目定位是可扩展的仿真原型，不是已经完成史料校准的历史重建系统。
-
-## 系统架构
-
-### 端到端事件流
-
-```mermaid
-flowchart TD
-    A[环境事件 Environment] --> B[受众解析 Recipient Resolver]
-    B --> C[角色感知 Perception]
-    C --> D[上下文构建 Context Builder]
-    D --> E[DeepSeek / Offline Policy]
-    E --> F[Pydantic Decision 校验]
-    F --> G[Tool Registry]
-    G --> H[Scheduler]
-    H --> I[Priority Event Queue]
-    I --> J[Python Event Handler]
-    J --> K[Agent / World / Social State]
-    J --> L[Event Store]
-    K -. 后续事件触发新的感知 .-> C
-```
-
-### 核心模块分工
-
-<div align="center">
-  <img src="docs/readme-tables/02-system-components.svg" alt="系统核心组件与职责" width="100%" />
-</div>
-
-<details>
-<summary><strong>查看原始表格（可复制、可检索）</strong></summary>
-
-| 模块 | 主要职责 | 执行边界 |
-| :--- | :--- | :--- |
-| Event Engine | 维护仿真时钟、事件队列、调度器与处理器注册 | 按事件时间推进；Python 处理器执行状态变更 |
-| Historical Agent | 保存身份、状态、记忆、目标、计划、关系与活动 | 为每个角色维护独立上下文与状态 |
-| ReAct Engine | 组织上下文、请求 LLM 或调用离线策略、校验 Decision | 只输出结构化行为决策，不直接写入世界状态 |
-| Tool Registry | 按动作名称分发工具并验证参数 | 把行为意图转换为待处理事件 |
-| World & Social | 管理角色、地点、受众解析与关系更新规则 | 通过事件处理器执行空间和关系变化 |
-| Event Store | 提供内存事件记录与 JSONL 持久化 | 保存事件执行状态与错误信息 |
-
-</details>
-
-### 1. 离散事件引擎
-
-仿真不是按固定时间步长遍历所有角色，而是直接推进到事件队列中下一条事件的触发时间。队列的排序键为：
-
-```text
-(trigger_time, priority, insertion_sequence)
-```
-
-先比较触发时间；同一时刻按优先级排序，**数值越小越先执行**；时间和优先级都相同时，按稳定插入顺序执行。
-
-<div align="center">
-  <img src="docs/readme-tables/03-event-engine.svg" alt="离散事件引擎组件" width="100%" />
-</div>
-
-<details>
-<summary><strong>查看原始表格（可复制、可检索）</strong></summary>
-
-| 组件 | 核心职责 | 实现要点 |
-| :--- | :--- | :--- |
-| SimulationClock | 维护当前仿真时间 | 要求时区感知时间；禁止时间倒退 |
-| EventQueue | 按触发时间和优先级取出事件 | 堆结构；稳定插入序号作为第三排序键 |
-| Scheduler | 创建并安排事件 | 生成 UUID；支持指定时间或延迟；拒绝过去事件 |
-| SimulationEngine | 推进时钟并分发事件 | 执行已注册处理器；单个事件失败后继续循环 |
-| EventStore | 记录事件结果 | 支持 InMemoryEventStore 与 JsonlEventStore |
-
-</details>
-
-`SimulationClock` 使用带时区的 `datetime`，拒绝时间倒退；`Scheduler.schedule()` 支持指定触发时间或相对延迟，并拒绝将事件安排到过去。事件状态包括 `PENDING`、`EXECUTED`、`FAILED` 和 `CANCELLED`。处理器发生异常时，引擎会记录失败事件并继续处理后续事件。
-
-事件传播支持四种受众：`GLOBAL`、`ROLE`、`LOCATION` 和 `DIRECT`。`World.resolve_recipients()` 根据受众范围解析接收角色，再为其安排感知事件。
-
-源码：[SimulationClock](core/clock.py) · [EventQueue](core/event_queue.py) · [Scheduler](core/scheduler.py) · [SimulationEngine](core/simulation_engine.py) · [World](core/world.py)
-
-### 2. ReAct 决策与工具边界
-
-感知事件触发决策。Context Builder 当前将以下信息组织为模型输入：
-
-- 角色档案与当前状态；
-- 当前感知事件；
-- 最近 5 条记忆；
-- 活跃目标；
-- 当前可用工具名称。
-
-模型需要输出 `Decision`，包括 `thought_summary`、`action_name`、`action_arguments` 和 `finish`。`thought_summary` 用于保存简短决策摘要，不要求输出详细思维过程。Decision 通过 Pydantic 校验后，ReAct Engine 才会按动作名称查询 Tool Registry。
-
-两种决策模式：
-
-- **LLM Mode：** 调用 DeepSeek Chat Completions 接口，请求 JSON Object 格式的结果。
-- **Offline Mode：** 使用县试场景的确定性规则，不依赖外部模型服务。
-
-当未配置 API Key，或发生代码中已捕获的请求、JSON 解析及 Decision 校验异常时，ReAct Engine 使用离线策略回退。工具执行结果会返回成功状态、消息和关联事件 ID。
-
-<div align="center">
-  <img src="docs/readme-tables/05-tools-events.svg" alt="行为工具与事件映射" width="100%" />
-</div>
-
-<details>
-<summary><strong>查看原始表格（可复制、可检索）</strong></summary>
-
-| 工具 | 前置检查 | 事件与结果 |
-| :--- | :--- | :--- |
-| send_letter | 校验目标角色与书信内容 | 1 分钟后创建书信事件；处理器再安排 2 小时后的送达事件 |
-| move_to | 校验目的地、角色和路线 | 调度移动开始事件；按路线耗时安排到达事件 |
-| study | 校验学习时长与活动描述 | 调度活动开始与结束；完成后按规则增加知识、消耗精力 |
-| socialize | 检查目标角色存在且双方同处一地 | 调度社会交互事件；由 Python 规则更新双方关系 |
-
-</details>
-
-工具只负责参数检查和事件调度，不直接修改 Agent 或 World 状态。具体状态变更由 `SimulationEngine` 中注册的 Python 事件处理器完成。
-
-源码：[ReActEngine](reasoning/react_engine.py) · [Decision](reasoning/decision_schema.py) · [Prompt Builder](reasoning/prompts.py) · [Tool Registry](tools/registry.py) · [Tools](tools/social_tools.py)
 
 ## 智能体建模
 
