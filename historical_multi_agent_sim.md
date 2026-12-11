@@ -206,7 +206,7 @@ Location 包含 ID、名称、地点类型和容量。MovementService 根据地�
 
 ```bash
 python -m venv .venv
-# Windows: .venv\\Scripts\\Activate.ps1
+# Windows: .venv\Scripts\Activate.ps1
 # Linux / WSL: source .venv/bin/activate
 python -m pip install -e .
 ```
