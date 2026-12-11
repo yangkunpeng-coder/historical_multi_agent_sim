@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="126" viewBox="0 0 1280 126" role="img" aria-labelledby="table-title table-desc">
+<title id="table-title">项目核心模块指标</title><desc id="table-desc">项目核心模块指标</desc>
+<rect x="0" y="2" width="1280" height="62" fill="#f3f4f6"/><line x1="0" y1="1.5" x2="1280" y2="1.5" stroke="#4b5563" stroke-width="3"/>
+<text x="160" y="39" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="160" y="39">行为工具</tspan></text>
+<text x="480" y="39" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="480" y="39">事件传播范围</tspan></text>
+<text x="800" y="39" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="800" y="39">活动类型</tspan></text>
+<text x="1120" y="39" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="1120" y="39">社会关系维度</tspan></text>
+<line x1="0" y1="64" x2="1280" y2="64" stroke="#6b7280" stroke-width="1.4"/>
+<text x="160" y="99" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="600" fill="#24292f"><tspan x="160" y="99">4</tspan></text>
+<text x="480" y="99" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="600" fill="#24292f"><tspan x="480" y="99">4</tspan></text>
+<text x="800" y="99" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="600" fill="#24292f"><tspan x="800" y="99">7</tspan></text>
+<text x="1120" y="99" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="600" fill="#24292f"><tspan x="1120" y="99">5</tspan></text>
+<line x1="0" y1="124.5" x2="1280" y2="124.5" stroke="#4b5563" stroke-width="3"/></svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="474" viewBox="0 0 1280 474" role="img" aria-labelledby="table-title table-desc">
+<title id="table-title">活动类型与状态效果</title><desc id="table-desc">活动类型与状态效果</desc>
+<rect x="0" y="2" width="1280" height="62" fill="#f3f4f6"/><line x1="0" y1="1.5" x2="1280" y2="1.5" stroke="#4b5563" stroke-width="3"/>
+<text x="18" y="39" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="18" y="39">活动类型</tspan></text>
+<text x="510" y="39" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="510" y="39">精力变化</tspan></text>
+<text x="678" y="39" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="678" y="39">其他状态变化</tspan></text>
+<line x1="0" y1="64" x2="1280" y2="64" stroke="#6b7280" stroke-width="1.4"/>
+<text x="18" y="99" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="99">休息（REST）</tspan></text>
+<text x="510" y="99" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="510" y="99">+25</tspan></text>
+<text x="678" y="99" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="678" y="99">—</tspan></text>
+<line x1="0" y1="122" x2="1280" y2="122" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="157" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="157">工作（WORK）</tspan></text>
+<text x="510" y="157" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="510" y="157">-15</tspan></text>
+<text x="678" y="157" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="678" y="157">金钱 +2</tspan></text>
+<line x1="0" y1="180" x2="1280" y2="180" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="215" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="215">学习（STUDY）</tspan></text>
+<text x="510" y="215" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="510" y="215">-10</tspan></text>
+<text x="678" y="215" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="678" y="215">知识 +4</tspan></text>
+<line x1="0" y1="238" x2="1280" y2="238" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="273" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="273">公务（OFFICIAL_DUTY）</tspan></text>
+<text x="510" y="273" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="510" y="273">-12</tspan></text>
+<text x="678" y="273" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="678" y="273">—</tspan></text>
+<line x1="0" y1="296" x2="1280" y2="296" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="331" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="331">社交（SOCIAL）</tspan></text>
+<text x="510" y="331" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="510" y="331">-5</tspan></text>
+<text x="678" y="331" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="678" y="331">—</tspan></text>
+<line x1="0" y1="354" x2="1280" y2="354" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="389" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="389">移动（TRAVEL）</tspan></text>
+<text x="510" y="389" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="510" y="389">-10</tspan></text>
+<text x="678" y="389" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="678" y="389">—</tspan></text>
+<line x1="0" y1="412" x2="1280" y2="412" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="447" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="447">特殊任务（SPECIAL_TASK）</tspan></text>
+<text x="510" y="447" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="510" y="447">-15</tspan></text>
+<text x="678" y="447" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="678" y="447">—</tspan></text>
+<line x1="0" y1="472.5" x2="1280" y2="472.5" stroke="#4b5563" stroke-width="3"/></svg>

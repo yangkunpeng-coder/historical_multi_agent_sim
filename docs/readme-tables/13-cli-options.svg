@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="242" viewBox="0 0 1280 242" role="img" aria-labelledby="table-title table-desc">
+<title id="table-title">命令行参数</title><desc id="table-desc">命令行参数</desc>
+<rect x="0" y="2" width="1280" height="62" fill="#f3f4f6"/><line x1="0" y1="1.5" x2="1280" y2="1.5" stroke="#4b5563" stroke-width="3"/>
+<text x="18" y="39" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="18" y="39">参数</tspan></text>
+<text x="500" y="39" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="500" y="39">默认值</tspan></text>
+<text x="698" y="39" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="698" y="39">说明</tspan></text>
+<line x1="0" y1="64" x2="1280" y2="64" stroke="#6b7280" stroke-width="1.4"/>
+<text x="18" y="99" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="99">--offline</tspan></text>
+<text x="500" y="99" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="500" y="99">关闭 LLM</tspan></text>
+<text x="698" y="99" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="698" y="99">强制使用县试离线确定性策略</tspan></text>
+<line x1="0" y1="122" x2="1280" y2="122" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="157" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="157">--max-events</tspan></text>
+<text x="500" y="157" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="500" y="157">100</tspan></text>
+<text x="698" y="157" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="698" y="157">单次运行最多处理的事件数</tspan></text>
+<line x1="0" y1="180" x2="1280" y2="180" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="215" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="215">--event-log</tspan></text>
+<text x="500" y="215" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="500" y="215">simulation_events.jsonl</tspan></text>
+<text x="698" y="215" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="698" y="215">JSONL 事件日志路径；以追加方式写入</tspan></text>
+<line x1="0" y1="240.5" x2="1280" y2="240.5" stroke="#4b5563" stroke-width="3"/></svg>

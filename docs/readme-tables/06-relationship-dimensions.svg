@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="358" viewBox="0 0 1280 358" role="img" aria-labelledby="table-title table-desc">
+<title id="table-title">社会关系五维结构</title><desc id="table-desc">社会关系五维结构</desc>
+<rect x="0" y="2" width="1280" height="62" fill="#f3f4f6"/><line x1="0" y1="1.5" x2="1280" y2="1.5" stroke="#4b5563" stroke-width="3"/>
+<text x="75" y="39" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="75" y="39">维度</tspan></text>
+<text x="168" y="39" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="168" y="39">英文名称</tspan></text>
+<text x="565" y="39" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="565" y="39">取值范围</tspan></text>
+<text x="698" y="39" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="698" y="39">解释</tspan></text>
+<line x1="0" y1="64" x2="1280" y2="64" stroke="#6b7280" stroke-width="1.4"/>
+<text x="75" y="99" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="75" y="99">T</tspan></text>
+<text x="168" y="99" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="168" y="99">Trust</tspan></text>
+<text x="565" y="99" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="565" y="99">-100 ～ 100</tspan></text>
+<text x="698" y="99" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="698" y="99">信任程度</tspan></text>
+<line x1="0" y1="122" x2="1280" y2="122" stroke="#d1d5db" stroke-width="1"/>
+<text x="75" y="157" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="75" y="157">A</tspan></text>
+<text x="168" y="157" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="168" y="157">Affinity</tspan></text>
+<text x="565" y="157" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="565" y="157">-100 ～ 100</tspan></text>
+<text x="698" y="157" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="698" y="157">亲近程度</tspan></text>
+<line x1="0" y1="180" x2="1280" y2="180" stroke="#d1d5db" stroke-width="1"/>
+<text x="75" y="215" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="75" y="215">F</tspan></text>
+<text x="168" y="215" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="168" y="215">Familiarity</tspan></text>
+<text x="565" y="215" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="565" y="215">0 ～ 100</tspan></text>
+<text x="698" y="215" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="698" y="215">熟悉程度</tspan></text>
+<line x1="0" y1="238" x2="1280" y2="238" stroke="#d1d5db" stroke-width="1"/>
+<text x="75" y="273" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="75" y="273">C</tspan></text>
+<text x="168" y="273" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="168" y="273">Cooperation</tspan></text>
+<text x="565" y="273" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="565" y="273">0 ～ 100</tspan></text>
+<text x="698" y="273" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="698" y="273">合作倾向</tspan></text>
+<line x1="0" y1="296" x2="1280" y2="296" stroke="#d1d5db" stroke-width="1"/>
+<text x="75" y="331" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="75" y="331">D</tspan></text>
+<text x="168" y="331" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="168" y="331">Conflict</tspan></text>
+<text x="565" y="331" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="565" y="331">0 ～ 100</tspan></text>
+<text x="698" y="331" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="698" y="331">冲突程度</tspan></text>
+<line x1="0" y1="356.5" x2="1280" y2="356.5" stroke="#4b5563" stroke-width="3"/></svg>

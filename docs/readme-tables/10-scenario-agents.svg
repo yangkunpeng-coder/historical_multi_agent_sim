@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="184" viewBox="0 0 1280 184" role="img" aria-labelledby="table-title table-desc">
+<title id="table-title">县试演示角色初始状态</title><desc id="table-desc">县试演示角色初始状态</desc>
+<rect x="0" y="2" width="1280" height="62" fill="#f3f4f6"/><line x1="0" y1="1.5" x2="1280" y2="1.5" stroke="#4b5563" stroke-width="3"/>
+<text x="18" y="39" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="18" y="39">角色</tspan></text>
+<text x="198" y="39" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="198" y="39">身份与特征</tspan></text>
+<text x="790" y="39" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="790" y="39">初始知识</tspan></text>
+<text x="970" y="39" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="970" y="39">初始金钱</tspan></text>
+<text x="1170" y="39" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="1170" y="39">初始地点</tspan></text>
+<line x1="0" y1="64" x2="1280" y2="64" stroke="#6b7280" stroke-width="1.4"/>
+<text x="18" y="99" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="99">李明</tspan></text>
+<text x="198" y="99" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="198" y="99">19 岁士子；勤勉、谨慎</tspan></text>
+<text x="790" y="99" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="790" y="99">6</tspan></text>
+<text x="970" y="99" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="970" y="99">8</tspan></text>
+<text x="1170" y="99" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="1170" y="99">李家</tspan></text>
+<line x1="0" y1="122" x2="1280" y2="122" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="157" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="157">王先生</tspan></text>
+<text x="198" y="157" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="198" y="157">52 岁塾师；严谨</tspan></text>
+<text x="790" y="157" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="790" y="157">80</tspan></text>
+<text x="970" y="157" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="970" y="157">30</tspan></text>
+<text x="1170" y="157" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="1170" y="157">王氏私塾</tspan></text>
+<line x1="0" y1="182.5" x2="1280" y2="182.5" stroke="#4b5563" stroke-width="3"/></svg>

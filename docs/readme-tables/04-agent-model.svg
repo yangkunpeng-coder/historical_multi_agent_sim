@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="474" viewBox="0 0 1280 474" role="img" aria-labelledby="table-title table-desc">
+<title id="table-title">智能体内部建模</title><desc id="table-desc">智能体内部建模</desc>
+<rect x="0" y="2" width="1280" height="62" fill="#f3f4f6"/><line x1="0" y1="1.5" x2="1280" y2="1.5" stroke="#4b5563" stroke-width="3"/>
+<text x="18" y="39" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="18" y="39">组成</tspan></text>
+<text x="268" y="39" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="268" y="39">保存内容</tspan></text>
+<text x="768" y="39" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="768" y="39">关键机制</tspan></text>
+<line x1="0" y1="64" x2="1280" y2="64" stroke="#6b7280" stroke-width="1.4"/>
+<text x="18" y="99" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="99">Profile</tspan></text>
+<text x="268" y="99" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="268" y="99">姓名、年龄、社会角色、背景与性格特征</tspan></text>
+<text x="768" y="99" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="768" y="99">Pydantic 数据模型</tspan></text>
+<line x1="0" y1="122" x2="1280" y2="122" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="157" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="157">State</tspan></text>
+<text x="268" y="157" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="268" y="157">位置、健康、精力、金钱、知识、当前活动与可用状态</tspan></text>
+<text x="768" y="157" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="768" y="157">字段范围校验</tspan></text>
+<line x1="0" y1="180" x2="1280" y2="180" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="215" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="215">Memory</tspan></text>
+<text x="268" y="215" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="268" y="215">时间戳、内容、重要性与元数据</tspan></text>
+<text x="768" y="215" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="768" y="215">默认容量 200；超容量时按重要性和时间淘汰</tspan></text>
+<line x1="0" y1="238" x2="1280" y2="238" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="273" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="273">Goal</tspan></text>
+<text x="268" y="273" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="268" y="273">目标描述、优先级、长期标记与状态</tspan></text>
+<text x="768" y="273" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="768" y="273">按优先级返回活跃目标</tspan></text>
+<line x1="0" y1="296" x2="1280" y2="296" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="331" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="331">Plan &amp; Task</tspan></text>
+<text x="268" y="331" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="268" y="331">动作、参数、依赖任务、优先级与完成状态</tspan></text>
+<text x="768" y="331" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="768" y="331">依赖未完成时任务不会进入 ready 队列</tspan></text>
+<line x1="0" y1="354" x2="1280" y2="354" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="389" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="389">Relationship</tspan></text>
+<text x="268" y="389" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="268" y="389">角色对其他角色的有向关系</tspan></text>
+<text x="768" y="389" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="768" y="389">信任、亲近度、熟悉度、合作、冲突五维</tspan></text>
+<line x1="0" y1="412" x2="1280" y2="412" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="447" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="447">Activity</tspan></text>
+<text x="268" y="447" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="268" y="447">当前活动、日程槽位与活动效果</tspan></text>
+<text x="768" y="447" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="768" y="447">活动开始和结束由事件调度</tspan></text>
+<line x1="0" y1="472.5" x2="1280" y2="472.5" stroke="#4b5563" stroke-width="3"/></svg>

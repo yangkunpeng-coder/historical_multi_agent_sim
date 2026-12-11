@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="358" viewBox="0 0 1280 358" role="img" aria-labelledby="table-title table-desc">
+<title id="table-title">离散事件引擎组件</title><desc id="table-desc">离散事件引擎组件</desc>
+<rect x="0" y="2" width="1280" height="62" fill="#f3f4f6"/><line x1="0" y1="1.5" x2="1280" y2="1.5" stroke="#4b5563" stroke-width="3"/>
+<text x="18" y="39" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="18" y="39">组件</tspan></text>
+<text x="288" y="39" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="288" y="39">核心职责</tspan></text>
+<text x="788" y="39" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="788" y="39">实现要点</tspan></text>
+<line x1="0" y1="64" x2="1280" y2="64" stroke="#6b7280" stroke-width="1.4"/>
+<text x="18" y="99" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="99">SimulationClock</tspan></text>
+<text x="288" y="99" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="288" y="99">维护当前仿真时间</tspan></text>
+<text x="788" y="99" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="788" y="99">要求时区感知时间；禁止时间倒退</tspan></text>
+<line x1="0" y1="122" x2="1280" y2="122" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="157" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="157">EventQueue</tspan></text>
+<text x="288" y="157" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="288" y="157">按触发时间和优先级取出事件</tspan></text>
+<text x="788" y="157" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="788" y="157">堆结构；稳定插入序号作为第三排序键</tspan></text>
+<line x1="0" y1="180" x2="1280" y2="180" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="215" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="215">Scheduler</tspan></text>
+<text x="288" y="215" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="288" y="215">创建并安排事件</tspan></text>
+<text x="788" y="215" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="788" y="215">生成 UUID；支持指定时间或延迟；拒绝过去事件</tspan></text>
+<line x1="0" y1="238" x2="1280" y2="238" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="273" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="273">SimulationEngine</tspan></text>
+<text x="288" y="273" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="288" y="273">推进时钟并分发事件</tspan></text>
+<text x="788" y="273" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="788" y="273">执行已注册处理器；单个事件失败后继续循环</tspan></text>
+<line x1="0" y1="296" x2="1280" y2="296" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="331" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="331">EventStore</tspan></text>
+<text x="288" y="331" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="288" y="331">记录事件结果</tspan></text>
+<text x="788" y="331" text-anchor="start" font-family="Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="788" y="331">支持 InMemoryEventStore 与 JsonlEventStore</tspan></text>
+<line x1="0" y1="356.5" x2="1280" y2="356.5" stroke="#4b5563" stroke-width="3"/></svg>
